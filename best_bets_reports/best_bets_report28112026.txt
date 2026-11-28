@@ -1,0 +1,41 @@
+================================================================================
+BEST BETS RANKING REPORT
+Generated: 2026-11-28 06:47:38 (Saturday)
+Races ranked by score gap between 1st and 2nd place dogs.
+Largest gap = strongest model confidence / best bet.
+================================================================================
+📊 GAP SUMMARY: median 7.62%  |  ≥20%: 0 race(s)  |  ≥10%: 7 race(s)  |  Total: 24 races
+================================================================================
+
+⚠️  Confidence guardrail excluded 54 low-edge race(s) from best-bet ranking.
+Rank  Track            Race       Gap  1st Dog                        1st%  2nd Dog                        2nd%
+----------------------------------------------------------------------------------------------------
+1     DUBBO            R9    19.6971%  Box 3 Tiny Nangar            35.0699%  Box 2 String By              15.3728%
+2     DUBBO            R2    16.1898%  Box 2 Jazzy Mcgraw           30.0089%  Box 8 Simply Dobie           13.8191%
+3     DUBBO            R4    13.7677%  Box 3 Denawen Beach          31.3085%  Box 2 Tracey Taro            17.5408%
+4     GOSFORD          R6    13.1560%  Box 8 Trunkey Aviator        27.1736%  Box 7 Kung Fu Ethics         14.0176%
+5     Cannington       R4    11.8893%  Box 1 Strip Weathers         26.8059%  Box 5 My Paddy Boy           14.9166%
+6     DUBBO            R10   11.6531%  Box 3 Red Rock Lotus         19.7648%  Box 6 Scotch All Round        8.1117%
+7     SANDOWN          R6    10.5190%  Box 7 Magpie Hector          24.9154%  Box 4 Mepunga Lara           14.3964%
+8     DUBBO            R7     9.5722%  Box 1 She's Crazy            22.2180%  Box 7 Chaotic                12.6458%
+9     SANDOWN          R1     9.5275%  Box 2 Aston Aquitaine        26.4659%  Box 4 Cruise Commander       16.9384%
+10    GOSFORD          R8     8.7237%  Box 8 West Rock Casey        26.2014%  Box 4 Pay Me                 17.4777%
+11    The Gardens      R1     7.8361%  Box 5 Travel Buddy           19.1458%  Box 7 Chronic Lola           11.3097%
+12    DUBBO            R8     7.6646%  Box 4 Karinya Shall Be       25.5278%  Box 6 Turbo Buster           17.8632%
+13    Warragul         R7     7.5828%  Box 8 Crisp                  25.2806%  Box 4 Time Meddler           17.6978%
+14    The Gardens      R5     7.0262%  Box 7 Royal Bandit           34.3055%  Box 8 Elsa Above             27.2793%
+15    Cannington       R7     6.8807%  Box 2 Just A Foreman         18.5066%  Box 4 Naughty Evie           11.6259%
+16    The Gardens      R2     6.7910%  Box 1 Secret's Free          17.5367%  Box 2 Percent                10.7457%
+17    Q PARKLANDS      R5     5.0005%  Box 1 Gabby Girl             16.5182%  Box 3 Victory Exam           11.5177%
+18    GOSFORD          R9     4.6991%  Box 4 Zipping Breanna        18.3722%  Box 7 Rita's Haircut         13.6731%
+19    Warragul         R2     4.4521%  Box 1 Where's Boris          18.1703%  Box 6 Cloncurry Lass         13.7182%
+20    The Gardens      R10    4.2857%  Box 1 She's A Tango          16.7564%  Box 6 Rockin' Mia            12.4707%
+21    Q PARKLANDS      R6     3.9637%  Box 7 Canya Eclipse          14.5385%  Box 2 Expedite               10.5748%
+22    SANDOWN          R5     3.3800%  Box 1 Cobble Hill            19.1090%  Box 2 House Of Sins          15.7290%
+23    Q PARKLANDS      R2     2.8612%  Box 1 Sin City Bright        13.0010%  Box 7 Statutory              10.1398%
+24    Cannington       R10    2.6124%  Box 1 Boom Panther           31.1287%  Box 2 Silent Mark            28.5163%
+----------------------------------------------------------------------------------------------------
+
+Total races ranked: 24
+
+🏆 BEST BET: DUBBO Race 9 - Box 3 Tiny Nangar (gap: 19.6971%)
