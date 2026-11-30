@@ -1,0 +1,57 @@
+================================================================================
+BEST BETS RANKING REPORT
+Generated: 2026-11-29 07:20:20 (Sunday)
+Races ranked by score gap between 1st and 2nd place dogs.
+Largest gap = strongest model confidence / best bet.
+================================================================================
+📊 GAP SUMMARY: median 4.88%  |  ≥20%: 4 race(s)  |  ≥10%: 11 race(s)  |  Total: 40 races
+================================================================================
+
+⚠️  Confidence guardrail excluded 42 low-edge race(s) from best-bet ranking.
+Rank  Track            Race       Gap  1st Dog                        1st%  2nd Dog                        2nd%
+----------------------------------------------------------------------------------------------------
+1     Bulli            R11   27.2527%  Box 2 Fliegen                37.9520%  Box 1 Ritzy Ethics           10.6993%
+2     Q LAKESIDE       R8    25.3847%  Box 1 Blue Magician          39.4177%  Box 8 Who's Idea             14.0330%
+3     ROCKHAMPTON      R6    23.1012%  Box 8 Bit Fancy Nancy        54.2393%  Box 4 Out The Bottle         31.1381%
+4     SALE             R1    20.0313%  Box 1 Her Twelve Step        32.3587%  Box 4 Sweet Peach            12.3274%
+5     Temora           R11   17.7454%  Box 1 Spring Fleur           29.8370%  Box 8 Spin Around Zogg       12.0916%
+6     Bulli            R2    14.9955%  Box 1 Cosmic Shift           31.6717%  Box 4 Jealousy A Curse       16.6762%
+7     Q LAKESIDE       R2    13.1629%  Box 7 Sheriff                28.8342%  Box 1 Zipping Alcaraz        15.6713%
+8     MT GAMBIER       R4    12.2269%  Box 1 Head For Home          37.6599%  Box 4 Gus Limes              25.4330%
+9     Temora           R4    11.9288%  Box 4 Iandra Grace           29.4900%  Box 7 Effervescence          17.5612%
+10    SALE             R4    11.6130%  Box 5 Closed My Eyes         26.8790%  Box 6 Callista               15.2660%
+11    Temora           R7    11.0704%  Box 7 Kai's The Limit        24.5050%  Box 2 Franky's Touch         13.4346%
+12    HEALESVILLE      R5     9.0990%  Box 8 Shima Stripe           23.8132%  Box 1 Rattlin' Bones         14.7142%
+13    Capalaba         R5     8.3689%  Box 1 Ringbark Sport         21.6854%  Box 4 Aliir                  13.3165%
+14    Temora           R5     7.7622%  Box 5 Eltina                 27.1189%  Box 2 Ms. Tropea             19.3567%
+15    Temora           R9     7.5608%  Box 4 Ascend Jacaranda       24.5759%  Box 1 Hey Marty              17.0151%
+16    Capalaba         R2     7.3615%  Box 8 Diagnostic             18.0102%  Box 7 Jakari Budgie          10.6487%
+17    Temora           R1     7.2083%  Box 1 Westside Georgia       20.0354%  Box 3 Count Your Chips       12.8271%
+18    HEALESVILLE      R11    7.1403%  Box 1 Mystic Dancer          18.0598%  Box 6 Bula                   10.9195%
+19    Bulli            R3     6.2849%  Box 4 Fly So High            18.2930%  Box 1 Big Cash               12.0081%
+20    HEALESVILLE      R1     4.9838%  Box 8 Lakeview Bells         24.3460%  Box 7 Indi Fluff             19.3622%
+21    HEALESVILLE      R12    4.7832%  Box 1 Zipping Tesfay         25.2873%  Box 7 Zipping Nuttall        20.5041%
+22    Q LAKESIDE       R3     4.5924%  Box 8 Red Rapidity           18.8202%  Box 7 Top The Lot            14.2278%
+23    Bulli            R1     4.5695%  Box 4 Lady Silhouette        16.8782%  Box 7 Rio Cleo               12.3087%
+24    SALE             R10    4.4554%  Box 8 Lakeview Sneaky        21.5524%  Box 7 He's A Collinda        17.0970%
+25    SALE             R2     4.3559%  Box 1 Just Vincent           20.6840%  Box 4 Snowy's Helmet         16.3281%
+26    SALE             R8     4.1715%  Box 7 Lakeview Liam          19.2205%  Box 1 Paw Pasadena           15.0490%
+27    Bulli            R10    4.1389%  Box 4 Foxtrot Ethics         17.6342%  Box 7 Major Mike             13.4953%
+28    ROCKHAMPTON      R2     4.0310%  Box 8 Galaxy Ghost           16.4999%  Box 2 Feisty Fawny           12.4689%
+29    SALE             R11    3.7491%  Box 2 Breakn' A Sweat        16.2444%  Box 8 Green Frog Cafe        12.4953%
+30    MT GAMBIER       R5     3.7247%  Box 4 Harry Chana            19.1501%  Box 8 Collective Kaos        15.4254%
+31    Q LAKESIDE       R4     3.4737%  Box 1 Hara's Dolly           15.9132%  Box 3 Shy Fortune            12.4395%
+32    HEALESVILLE      R10    2.8588%  Box 7 Here Comes Billy       24.5599%  Box 5 Got Flair              21.7011%
+33    MT GAMBIER       R8     2.5316%  Box 2 Ringer's Girl          15.7552%  Box 1 Miss Chapo             13.2236%
+34    Q LAKESIDE       R6     2.5280%  Box 8 Surrealist             25.3455%  Box 1 Gramercy Garry         22.8175%
+35    Temora           R6     2.3203%  Box 3 Kostecki               21.1224%  Box 1 Paw Hart               18.8021%
+36    HEALESVILLE      R8     2.2852%  Box 1 Gunai Rambo            19.8447%  Box 8 Archie Mcivor          17.5595%
+37    SALE             R12    1.9575%  Box 5 Packham Punch          16.1051%  Box 3 Paw Wonder             14.1476%
+38    HEALESVILLE      R2     1.9438%  Box 7 Lady Persimmon         22.4907%  Box 6 Guardian               20.5469%
+39    MT GAMBIER       R9     1.3749%  Box 4 Noble Rascal           16.8919%  Box 2 Compute                15.5170%
+40    MT GAMBIER       R1     1.2865%  Box 5 Wal To Burn            17.4148%  Box 4 Always A Smile         16.1283%
+----------------------------------------------------------------------------------------------------
+
+Total races ranked: 40
+
+🏆 BEST BET: Bulli Race 11 - Box 2 Fliegen (gap: 27.2527%)
