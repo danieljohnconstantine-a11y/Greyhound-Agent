@@ -1,0 +1,59 @@
+================================================================================
+BEST BETS RANKING REPORT
+Generated: 2026-11-30 20:19:30 (Monday)
+Races ranked by score gap between 1st and 2nd place dogs.
+Largest gap = strongest model confidence / best bet.
+================================================================================
+📊 GAP SUMMARY: median 6.33%  |  ≥20%: 0 race(s)  |  ≥10%: 12 race(s)  |  Total: 42 races
+================================================================================
+
+⚠️  Confidence guardrail excluded 80 low-edge race(s) from best-bet ranking.
+Rank  Track            Race       Gap  1st Dog                        1st%  2nd Dog                        2nd%
+----------------------------------------------------------------------------------------------------
+1     WARRNAMBOOL      R10   18.8484%  Box 7 Napier Bale            36.2000%  Box 2 Go Harry Go            17.3516%
+2     SHEPPARTON       R9    17.7460%  Box 1 Magic Loki             30.4981%  Box 5 Ivory Hamada           12.7521%
+3     WARRNAMBOOL      R1    15.2160%  Box 2 Miss Outback           29.8081%  Box 7 Inga Ryder             14.5921%
+4     SHEPPARTON       R8    13.2526%  Box 1 Solar Spectrum         41.3938%  Box 5 Trick                  28.1412%
+5     BALLARAT         R5    12.9044%  Box 1 Paw Judd               30.6751%  Box 5 Hartland Bonnie        17.7707%
+6     HEALESVILLE      R11   12.5433%  Box 8 Zippi Mustang          29.8942%  Box 1 Midnight In Sale       17.3509%
+7     HEALESVILLE      R6    11.3438%  Box 7 Yeah You               24.9991%  Box 3 Jet Sprint             13.6553%
+8     WARRNAMBOOL      R5    11.2712%  Box 1 Kensington Flyer       29.3801%  Box 2 High Cobber            18.1089%
+9     Q STRAIGHT       R5    10.9786%  Box 4 Three Mates            24.2437%  Box 3 Atomic Tiger           13.2651%
+10    WARRNAMBOOL      R6    10.7975%  Box 3 Seats Two              36.5494%  Box 7 Paw Tiffy              25.7519%
+11    SHEPPARTON       R14   10.5716%  Box 1 Paw Kramer             27.5039%  Box 6 Not Sorry              16.9323%
+12    BALLARAT         R11   10.2310%  Box 1 Pretty Panama          27.9300%  Box 3 Dimora Stripey         17.6990%
+13    WARRNAMBOOL      R7     9.9826%  Box 7 Ollie Deeds            35.0252%  Box 4 Noble Dash             25.0426%
+14    WARRNAMBOOL      R2     9.3693%  Box 1 Ilium                  28.3836%  Box 4 Scheming Mclean        19.0143%
+15    Angle Park       R1     8.9340%  Box 4 Little Lockett         28.3538%  Box 2 Bing Bing Slayer       19.4198%
+16    BALLARAT         R10    8.8934%  Box 3 Rachel                 22.3140%  Box 8 Street Sixty Six       13.4206%
+17    GRAFTON          R1     8.3219%  Box 8 Olivia Said No         18.3911%  Box 4 Robell Donny           10.0692%
+18    TOWNSVILLE       R4     7.9666%  Box 7 Swing Shift            21.6716%  Box 4 Demister               13.7050%
+19    Q STRAIGHT       R12    7.7718%  Box 4 Luna Rose              17.7140%  Box 1 Primer Pearl            9.9422%
+20    Maitland         R2     7.3525%  Box 1 Calais                 32.9265%  Box 2 Rowdy Syron            25.5740%
+21    Maitland         R7     6.7348%  Box 6 All About Arlo         22.2321%  Box 3 I'm Alright            15.4973%
+22    GRAFTON          R8     5.9198%  Box 8 Soul Of Fire           17.6357%  Box 2 Strike A Picture       11.7159%
+23    SHEPPARTON       R4     5.5679%  Box 3 Fast Reply             17.4686%  Box 2 Doongalla Parody       11.9007%
+24    GRAFTON          R9     5.2712%  Box 1 Time To Work           17.0129%  Box 6 Scotch Blaster         11.7417%
+25    TOWNSVILLE       R6     5.0467%  Box 8 Murcia                 21.0162%  Box 6 Hara's Ocean           15.9695%
+26    Angle Park       R2     5.0157%  Box 1 Home Run Ohtani        24.1513%  Box 2 Prison Jacked          19.1356%
+27    Maitland         R5     4.6142%  Box 6 Bentley Elvis          15.9020%  Box 1 Jonesy Revenge         11.2878%
+28    SHEPPARTON       R12    3.9901%  Box 8 Ghost Walker           16.2230%  Box 5 Hartland Axel          12.2329%
+29    GRAFTON          R2     3.8918%  Box 2 Orara Bob              15.3643%  Box 8 Albert's Return        11.4725%
+30    Q STRAIGHT       R4     3.8588%  Box 1 Tuxedo Ted             15.3682%  Box 2 Duran                  11.5094%
+31    BALLARAT         R6     3.7877%  Box 1 Punitive               15.2524%  Box 7 Quest For Junior       11.4647%
+32    BALLARAT         R8     3.1939%  Box 7 Son Of Witchy          14.7922%  Box 2 Super Seafarer         11.5983%
+33    Maitland         R6     3.0642%  Box 3 Rare Earth             14.2896%  Box 4 Whitey                 11.2254%
+34    BALLARAT         R1     2.7336%  Box 1 She's My Promise       16.9092%  Box 2 Dusty Ella             14.1756%
+35    Angle Park       R3     2.6150%  Box 1 Achilles Legend        18.4813%  Box 6 Idealistic             15.8663%
+36    BALLARAT         R13    2.2705%  Box 3 Imposter               15.5521%  Box 7 Paw Ezra               13.2816%
+37    Q STRAIGHT       R10    2.1126%  Box 4 Chopper Sure Can       21.2427%  Box 2 Ready Already          19.1301%
+38    TOWNSVILLE       R3     2.0989%  Box 1 Teleporter             13.5167%  Box 8 Connecticut            11.4178%
+39    Mandurah         R3     1.8093%  Box 2 Fearless Nitro         13.3339%  Box 3 Dodgy Sonny            11.5246%
+40    Q STRAIGHT       R9     1.7009%  Box 5 My Vengeance           14.1515%  Box 4 Goldstar Leroy         12.4506%
+41    HEALESVILLE      R1     1.5884%  Box 8 Big Darryl             12.3318%  Box 1 Mt. View Gwen          10.7434%
+42    Maitland         R8     1.5689%  Box 4 Not Clifford           12.3845%  Box 5 Big Del                10.8156%
+----------------------------------------------------------------------------------------------------
+
+Total races ranked: 42
+
+🏆 BEST BET: WARRNAMBOOL Race 10 - Box 7 Napier Bale (gap: 18.8484%)
