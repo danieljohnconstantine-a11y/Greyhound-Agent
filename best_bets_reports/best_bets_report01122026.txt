@@ -1,0 +1,71 @@
+================================================================================
+BEST BETS RANKING REPORT
+Generated: 2026-12-01 21:36:09 (Tuesday)
+Races ranked by score gap between 1st and 2nd place dogs.
+Largest gap = strongest model confidence / best bet.
+================================================================================
+📊 GAP SUMMARY: median 6.71%  |  ≥20%: 5 race(s)  |  ≥10%: 13 race(s)  |  Total: 54 races
+================================================================================
+
+⚠️  Confidence guardrail excluded 76 low-edge race(s) from best-bet ranking.
+Rank  Track            Race       Gap  1st Dog                        1st%  2nd Dog                        2nd%
+----------------------------------------------------------------------------------------------------
+1     TOWNSVILLE       R4    33.1485%  Box 1 Dodgem Dash            42.2475%  Box 4 She's Snappy            9.0990%
+2     HORSHAM          R8    29.1783%  Box 6 Freight Express        48.7846%  Box 1 Commanche Jack         19.6063%
+3     Angle Park       R5    23.1509%  Box 2 Russo                  39.5053%  Box 6 Brindle Benny          16.3544%
+4     DARWIN           R1    21.1023%  Box 1 Terrible News          37.5592%  Box 4 Territory Life         16.4569%
+5     WAGGA            R7    20.1453%  Box 1 Pitstone Nicky         43.7502%  Box 2 Wreny Rocket           23.6049%
+6     Warragul         R10   19.2329%  Box 2 Ash Intention          30.3502%  Box 8 Nova Rose              11.1173%
+7     DARWIN           R5    18.2790%  Box 1 Bagot Bullet           34.7809%  Box 2 Wise Scarlet           16.5019%
+8     Angle Park       R9    16.8734%  Box 3 Springvale Margi       34.6026%  Box 1 Queen Flow             17.7292%
+9     WAGGA            R9    16.1401%  Box 1 Tiggerlong Bingo       36.4088%  Box 4 Got A Setting          20.2687%
+10    Mandurah         R1    15.5037%  Box 8 Jorai Monelli          36.7210%  Box 2 Sozin's Fury           21.2173%
+11    Warragul         R2    13.2449%  Box 8 Paw Drummond           30.7403%  Box 2 Not A Fan              17.4954%
+12    Angle Park       R1    12.1659%  Box 2 Cool It Miss           26.4192%  Box 1 Rock On Bub            14.2533%
+13    Mandurah         R4    10.6904%  Box 1 Jalani Monelli         33.8238%  Box 4 Sweet Maple            23.1334%
+14    Warragul         R7     9.8834%  Box 2 Bernardo Blue          21.8897%  Box 5 Zipping Joliette       12.0063%
+15    Warragul         R1     9.7205%  Box 1 Chalky Boy             26.2019%  Box 3 Refreshed              16.4814%
+16    Warragul         R5     9.4377%  Box 4 Man Of Courage         24.0871%  Box 2 Doongalla Rocket       14.6494%
+17    HORSHAM          R7     8.8976%  Box 2 Tag Along              22.2334%  Box 1 Opawa Harrison         13.3358%
+18    Bulli            R6     8.4090%  Box 1 Karoline Banner        21.8988%  Box 2 Melania Banner         13.4898%
+19    GOSFORD          R6     7.8403%  Box 2 Woopi Bluebirds        19.3201%  Box 3 Sudden Surprise        11.4798%
+20    Angle Park       R7     7.8257%  Box 6 Lost At Sea            27.3232%  Box 4 All The Sass           19.4975%
+21    GEELONG          R11    7.4708%  Box 5 Reliable Motor         20.4817%  Box 8 Kraken Babe            13.0109%
+22    HORSHAM          R6     7.3819%  Box 1 Aston Hercules         35.8706%  Box 2 Jilliby Pixie          28.4887%
+23    Mandurah         R6     7.1612%  Box 3 Pop Diva               17.7418%  Box 7 Reiko Boom             10.5806%
+24    Warragul         R4     7.0564%  Box 2 Cumulate               31.3110%  Box 8 Hard Man               24.2546%
+25    Bulli            R1     6.9512%  Box 1 Need To Fly            20.0092%  Box 7 Dynamic Legacy         13.0580%
+26    Angle Park       R11    6.8027%  Box 1 Sebon Knight           29.1328%  Box 4 Simba Rose             22.3301%
+27    GEELONG          R1     6.7759%  Box 1 Paw Ulala              17.6950%  Box 6 Midori Mayhem          10.9191%
+28    HORSHAM          R4     6.6458%  Box 8 Tick Returns           28.7205%  Box 7 Paw Allesandra         22.0747%
+29    DARWIN           R9     6.5571%  Box 4 Go Gem Go              23.3299%  Box 5 Canya Molly            16.7728%
+30    Mandurah         R9     6.3811%  Box 8 Supreme Zeus           26.4574%  Box 5 Flow Deluxe            20.0763%
+31    GEELONG          R2     6.3706%  Box 1 Paw Squirtle           16.9360%  Box 5 My Peppa               10.5654%
+32    HOBART           R6     6.1805%  Box 8 Zipping Nick           22.0676%  Box 4 Arlo's Pet             15.8871%
+33    HOBART           R2     5.8106%  Box 4 Selsdon                16.3823%  Box 1 Mr Carter              10.5717%
+34    DARWIN           R3     5.7258%  Box 6 Last Enigma            18.9924%  Box 4 Selena's Chance        13.2666%
+35    Q LAKESIDE       R4     5.1329%  Box 1 Overshadow Gunn        16.4885%  Box 7 Shark Tooth            11.3556%
+36    TOWNSVILLE       R3     5.0155%  Box 4 Cocoa Express          22.2722%  Box 7 Farmor Whisky          17.2567%
+37    GEELONG          R5     4.8509%  Box 8 Paw Larry              14.2792%  Box 6 Paw Jelani              9.4283%
+38    TOWNSVILLE       R6     4.7779%  Box 2 Tau Ceti               22.9987%  Box 1 Lucky Fireball         18.2208%
+39    Angle Park       R6     4.4147%  Box 4 Toora Gracie           19.8754%  Box 2 Miss Piper             15.4607%
+40    HORSHAM          R13    4.0096%  Box 3 Paw Vancouver          14.7665%  Box 7 Loco Boom              10.7569%
+41    GEELONG          R6     3.7958%  Box 3 Red Cabang             19.0155%  Box 5 Valve Bounce           15.2197%
+42    GEELONG          R12    2.9351%  Box 7 Star Of Venus          12.0603%  Box 6 Kraken Zack             9.1252%
+43    WAGGA            R8     2.6759%  Box 2 Paw Hart               16.0379%  Box 1 Arka Air               13.3620%
+44    Mandurah         R5     2.6338%  Box 7 Bing Bing Jet          16.5117%  Box 1 Mach Speed             13.8779%
+45    Q LAKESIDE       R6     2.5358%  Box 8 Ronan                  12.6486%  Box 9 Jungle Girl            10.1128%
+46    GEELONG          R4     2.3210%  Box 2 Perfect Gloss          13.3928%  Box 4 Picasso Science        11.0718%
+47    GOSFORD          R10    2.2296%  Box 1 Bigbad Maisie          17.5338%  Box 3 Mulwee Jaffa           15.3042%
+48    Angle Park       R10    1.9813%  Box 2 Adhana Remi            22.7052%  Box 1 Black Wanda            20.7239%
+49    HORSHAM          R9     1.9069%  Box 5 Moraine Damian         11.9402%  Box 4 Paw Lampades           10.0333%
+50    Q LAKESIDE       R2     1.5651%  Box 5 Morobe Mischief        12.8455%  Box 8 Stack Of Dreams        11.2804%
+51    Q LAKESIDE       R1     1.5491%  Box 2 Just A Rose            18.0652%  Box 8 I'm Fabio              16.5161%
+52    Angle Park       R2     1.4704%  Box 1 Waikarie Koby          15.5171%  Box 6 I'm My Design          14.0467%
+53    HOBART           R5     1.4252%  Box 4 Frenzy                 18.9479%  Box 5 Scooby Danger          17.5227%
+54    GOSFORD          R8     1.3454%  Box 6 Koda Mulwee            12.7477%  Box 5 Karli Mulwee           11.4023%
+----------------------------------------------------------------------------------------------------
+
+Total races ranked: 54
+
+🏆 BEST BET: TOWNSVILLE Race 4 - Box 1 Dodgem Dash (gap: 33.1485%)
