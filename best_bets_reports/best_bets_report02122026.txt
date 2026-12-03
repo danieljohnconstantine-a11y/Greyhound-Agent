@@ -1,0 +1,61 @@
+================================================================================
+BEST BETS RANKING REPORT
+Generated: 2026-12-02 12:53:17 (Wednesday)
+Races ranked by score gap between 1st and 2nd place dogs.
+Largest gap = strongest model confidence / best bet.
+================================================================================
+⚠️  DAY CONTEXT (Wednesday): 2 major metro meeting(s) in card (Meadows/Cannington/WP). Metro Saturday fields are highly competitive — smaller gaps than provincial days are normal and expected.
+📊 GAP SUMMARY: median 5.65%  |  ≥20%: 3 race(s)  |  ≥10%: 10 race(s)  |  Total: 43 races
+================================================================================
+
+⚠️  Confidence guardrail excluded 65 low-edge race(s) from best-bet ranking.
+Rank  Track            Race       Gap  1st Dog                        1st%  2nd Dog                        2nd%
+----------------------------------------------------------------------------------------------------
+1     BENDIGO          R10   25.9707%  Box 2 Chain Drive            40.8068%  Box 8 My Name's Evelyn       14.8361%
+2     Cannington       R10   22.6683%  Box 5 Counterstrike          35.5845%  Box 7 Bootleg Boy            12.9162%
+3     BENDIGO          R1    20.1628%  Box 1 Demon Days             34.1575%  Box 4 Miss Rogue             13.9947%
+4     Q LAKESIDE       R2    18.6977%  Box 1 Classy Pickle          30.0892%  Box 2 Texada                 11.3915%
+5     NOWRA            R2    17.1675%  Box 2 Zipping Hopkins        39.3295%  Box 1 Zipping Kristoff       22.1620%
+6     ROCKHAMPTON      R1    11.2680%  Box 3 Wipeout Weed           25.0065%  Box 8 Lemnos Lass            13.7385%
+7     BALLARAT         R10   11.0263%  Box 7 Paw Quinby             30.8503%  Box 2 Silent Knight          19.8240%
+8     NOWRA            R3    10.4204%  Box 4 Zeal Legacy            23.2640%  Box 5 Manson Lamps           12.8436%
+9     ROCKHAMPTON      R6    10.3728%  Box 4 Great Terms            21.9250%  Box 2 Swan's Spirit          11.5522%
+10    RICHMOND         R11   10.2233%  Box 8 Maximus Meridius       27.6167%  Box 1 Boston Strong          17.3934%
+11    NOWRA            R5     9.7842%  Box 2 Dynamic Bella          28.3492%  Box 3 Cumbria Hunter         18.5650%
+12    RICHMOND         R12    9.5163%  Box 5 Exemplary              24.4724%  Box 2 Silvertree Adam        14.9561%
+13    Capalaba         R4     8.8594%  Box 8 Winter Whisky          28.0755%  Box 5 Magic Deuce            19.2161%
+14    NOWRA            R7     8.1775%  Box 1 Evie Grace             21.9423%  Box 8 Cumbria Kai            13.7648%
+15    ROCKHAMPTON      R4     8.1669%  Box 2 Crawford Dreamer       23.2916%  Box 7 Bella Matilda          15.1247%
+16    Capalaba         R8     7.1847%  Box 3 Velocity Yin           15.0462%  Box 8 Jag The Joker           7.8615%
+17    BALLARAT         R1     7.0862%  Box 4 Sphinx Keeping         17.7883%  Box 5 Wyong Barnaby          10.7021%
+18    ROCKHAMPTON      R7     6.9809%  Box 1 Riding Solo            20.4305%  Box 7 Dearden                13.4496%
+19    Meadows          R1     6.5088%  Box 1 Late Entry             25.5224%  Box 4 Lies You Told          19.0136%
+20    Capalaba         R6     6.4270%  Box 6 My Mate Nick           18.2388%  Box 3 Hear The Crow          11.8118%
+21    BALLARAT         R11    5.9125%  Box 4 Oza Audacity           20.6943%  Box 6 Street Legal           14.7818%
+22    RICHMOND         R6     5.6458%  Box 2 Clarice Keeping        20.4634%  Box 1 Spring Rota            14.8176%
+23    Q LAKESIDE       R12    5.4074%  Box 5 Federal Voodoo         20.1900%  Box 8 Fast Felix             14.7826%
+24    NOWRA            R1     5.3093%  Box 2 Tennessee Jet          20.0715%  Box 1 Opo Force              14.7622%
+25    Cannington       R3     5.2472%  Box 1 Tears Of Chaos         15.8797%  Box 6 Aston Camino           10.6325%
+26    Q LAKESIDE       R14    4.4217%  Box 1 No Refund              17.4723%  Box 3 All Stripe             13.0506%
+27    BENDIGO          R6     3.8982%  Box 8 Alligator Rock         16.0871%  Box 4 Valletta Pearl         12.1889%
+28    Capalaba         R7     3.8301%  Box 1 Sassy Sandy            13.8088%  Box 6 Big Cuddle              9.9787%
+29    Q LAKESIDE       R13    3.8109%  Box 7 Summer's Edition       21.2126%  Box 3 Onyx Flame             17.4017%
+30    NOWRA            R8     3.5725%  Box 5 Zipping Anya           15.7477%  Box 2 Maravillas             12.1752%
+31    Capalaba         R5     3.5607%  Box 3 Jet Springer           14.9413%  Box 1 Daysea's Tim           11.3806%
+32    Q LAKESIDE       R9     3.3593%  Box 2 Redeemer's Way         27.7533%  Box 3 Best Yet               24.3940%
+33    Q LAKESIDE       R11    3.2553%  Box 2 Sammy Acres            13.5847%  Box 1 Goldstar Aimee         10.3294%
+34    Cannington       R9     3.2278%  Box 5 Colonel The Boss       18.0329%  Box 2 West On Brodie         14.8051%
+35    Capalaba         R1     2.9592%  Box 2 Cowboy Up              13.6628%  Box 8 Lucifer's Aurora       10.7036%
+36    RICHMOND         R7     2.9520%  Box 3 Fire Hawk              19.0070%  Box 2 Fort Knox              16.0550%
+37    NOWRA            R11    2.7353%  Box 2 Towering Luke          14.8644%  Box 8 Majestic Pearl         12.1291%
+38    BENDIGO          R7     2.6835%  Box 7 Thought Of That        13.2373%  Box 8 Go Fish                10.5538%
+39    RICHMOND         R8     2.5281%  Box 3 Canya Win Coin         16.4107%  Box 7 Three Hundred          13.8826%
+40    BENDIGO          R5     2.5230%  Box 4 Chappy's Hikari        17.6754%  Box 1 Darra Sapphire         15.1524%
+41    Cannington       R8     2.0306%  Box 3 Global Chat            12.8183%  Box 6 Rocking Roma           10.7877%
+42    BALLARAT         R5     1.8744%  Box 2 Hey Pretty             13.3710%  Box 3 Exquisite Lass         11.4966%
+43    BALLARAT         R2     1.6757%  Box 6 Reg                    13.5575%  Box 4 Pocket Evidence        11.8818%
+----------------------------------------------------------------------------------------------------
+
+Total races ranked: 43
+
+🏆 BEST BET: BENDIGO Race 10 - Box 2 Chain Drive (gap: 25.9707%)
