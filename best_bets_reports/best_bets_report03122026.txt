@@ -1,0 +1,81 @@
+================================================================================
+BEST BETS RANKING REPORT
+Generated: 2026-12-03 18:49:31 (Thursday)
+Races ranked by score gap between 1st and 2nd place dogs.
+Largest gap = strongest model confidence / best bet.
+================================================================================
+📊 GAP SUMMARY: median 6.21%  |  ≥20%: 5 race(s)  |  ≥10%: 22 race(s)  |  Total: 64 races
+================================================================================
+
+⚠️  Confidence guardrail excluded 87 low-edge race(s) from best-bet ranking.
+Rank  Track            Race       Gap  1st Dog                        1st%  2nd Dog                        2nd%
+----------------------------------------------------------------------------------------------------
+1     WARRNAMBOOL      R7    24.4119%  Box 7 Flying Intention       42.1462%  Box 6 Paw Ensley             17.7343%
+2     HOBART           R6    23.9561%  Box 1 Canya Excite Me        37.1560%  Box 7 Seaton                 13.1999%
+3     Warragul         R10   22.6071%  Box 2 Kenzie Kid             38.4300%  Box 1 Minh Teddy             15.8229%
+4     GUNNEDAH         R7    22.3837%  Box 7 Swift Ariel            37.3814%  Box 1 Shrewd Ethics          14.9977%
+5     SHEPPARTON       R11   21.0438%  Box 1 Koda                   32.2274%  Box 7 Amron Tommy            11.1836%
+6     Angle Park       R11   19.5731%  Box 5 Adhana Snag            37.8542%  Box 2 Little Bit Chic        18.2811%
+7     Warragul         R9    18.6610%  Box 2 Dream On Allan         35.4170%  Box 8 Daintree Gav           16.7560%
+8     SANDOWN          R2    18.5100%  Box 2 Kalokalo               35.2665%  Box 6 Saint Fishy            16.7565%
+9     CASINO           R1    17.6845%  Box 2 Princess Pudding       29.4132%  Box 4 Lizzy Boost            11.7287%
+10    MT GAMBIER       R3    16.8921%  Box 1 Diastatic              33.7862%  Box 2 Aston Patten           16.8941%
+11    GOSFORD          R8    16.1948%  Box 1 Zipping Jamal          36.2960%  Box 2 Euro Keeping           20.1012%
+12    SANDOWN          R6    15.3860%  Box 1 Gamora Bale            30.6691%  Box 4 Storm Hustler          15.2831%
+13    GOSFORD          R7    15.2154%  Box 7 Vintage Tiger          25.9715%  Box 4 Flash Bandit           10.7561%
+14    GUNNEDAH         R5    15.1995%  Box 8 Zipping Sinner         30.8384%  Box 2 Kalani Chris           15.6389%
+15    Mandurah         R1    13.7979%  Box 8 Lolly Deluxe           37.2255%  Box 1 Dixies Shadow          23.4276%
+16    Warragul         R3    13.6303%  Box 1 Shadow Boxer           26.3255%  Box 4 I'm Bobby              12.6952%
+17    HOBART           R9    13.3114%  Box 3 Vander Ross            35.2870%  Box 1 Buckle Up Yollie       21.9756%
+18    CASINO           R6    12.5500%  Box 2 Lilly Dutton           26.7117%  Box 7 Kingsbrae Arlo         14.1617%
+19    SHEPPARTON       R7    11.0431%  Box 2 Lacrimal               22.6015%  Box 8 Mia Blonde             11.5584%
+20    Q STRAIGHT       R9    11.0167%  Box 2 Boney Maloney          27.0999%  Box 1 Sapphire King          16.0832%
+21    HOBART           R8    10.5540%  Box 4 Daysea's Max           26.1291%  Box 1 Black Star Riot        15.5751%
+22    Angle Park       R9    10.3874%  Box 8 Oregon Janet           42.3308%  Box 4 Weblec Polly           31.9434%
+23    CASINO           R10    9.3697%  Box 2 Lara Dutton            27.1694%  Box 7 Wilgunya Prince        17.7997%
+24    Q STRAIGHT       R7     9.1863%  Box 1 Goldstar Imogen        19.5069%  Box 3 Crack A Beer           10.3206%
+25    MT GAMBIER       R8     8.3791%  Box 2 Magpie Spice           22.6668%  Box 5 Rocklea Earle          14.2877%
+26    SHEPPARTON       R2     7.8381%  Box 3 Justice Denied         26.1509%  Box 4 No Man's Land          18.3128%
+27    Q STRAIGHT       R8     7.4584%  Box 7 On A Roll              19.6394%  Box 8 Max's Wish             12.1810%
+28    Warragul         R8     6.4803%  Box 2 Audacious Paddy        20.5251%  Box 1 Smooth Prince          14.0448%
+29    WARRNAMBOOL      R10    6.4790%  Box 2 Doongalla Al           18.4815%  Box 7 Kuebiko                12.0025%
+30    HOBART           R7     6.4770%  Box 1 Askern Violet          29.6973%  Box 4 King Gando             23.2203%
+31    Mandurah         R2     6.3939%  Box 2 Turn Back Prime        15.9045%  Box 4 Like Lava               9.5106%
+32    Warragul         R12    6.3297%  Box 1 Bowie Sunny            20.0333%  Box 4 Warrior Jack           13.7036%
+33    SANDOWN          R12    6.0945%  Box 5 Viking Ruler           18.6924%  Box 2 Greysynd Bonnie        12.5979%
+34    Q LAKESIDE       R7     6.0463%  Box 1 Bionic Hope            22.3840%  Box 5 Professor Moana        16.3377%
+35    Mandurah         R4     5.9763%  Box 5 West On Halo           23.7196%  Box 1 Canya Believe It       17.7433%
+36    SHEPPARTON       R12    5.4937%  Box 1 Salt Speckle           30.3332%  Box 2 Scott Aliferous        24.8395%
+37    Mandurah         R5     5.3146%  Box 1 Smell Like Rose        18.7895%  Box 8 Binnaway Charm         13.4749%
+38    Q LAKESIDE       R1     5.1116%  Box 1 Claire Bear            19.0326%  Box 8 Khalifa                13.9210%
+39    HOBART           R10    5.0177%  Box 1 Blackpool Trip         23.1153%  Box 4 Peco                   18.0976%
+40    Q STRAIGHT       R4     5.0045%  Box 3 Warrego Rain           15.2193%  Box 8 Professor Starr        10.2148%
+41    HOBART           R2     4.9383%  Box 2 Carissa's Baby         23.4130%  Box 3 Red Day                18.4747%
+42    CASINO           R12    4.8770%  Box 1 Polar Magic            19.6021%  Box 4 Jimary Butterfly       14.7251%
+43    Mandurah         R3     4.6808%  Box 2 Chicken Fish           16.9318%  Box 5 Binnaway Oak           12.2510%
+44    SHEPPARTON       R13    4.2377%  Box 1 Shrek's Brother        15.9869%  Box 2 Bogan Bend             11.7492%
+45    GOSFORD          R4     4.1827%  Box 1 Jackpot Chevy          16.1581%  Box 5 Tarawi Rex             11.9754%
+46    MT GAMBIER       R11    4.0370%  Box 1 Mashed Potato          25.8171%  Box 8 Brian                  21.7801%
+47    Mandurah         R10    3.9579%  Box 1 Bodak Yellow           17.4904%  Box 6 Tide Is High           13.5325%
+48    Q STRAIGHT       R10    3.8590%  Box 4 All On Black           15.1564%  Box 3 Hara's Mosaic          11.2974%
+49    Q STRAIGHT       R3     3.7966%  Box 2 Sweet Bairn            17.3566%  Box 3 Earn Your Keep         13.5600%
+50    MT GAMBIER       R9     3.6596%  Box 8 Pineview Disco         20.9807%  Box 6 Black Eye Freddy       17.3211%
+51    MT GAMBIER       R2     2.9079%  Box 8 Cantara Gypsy          16.8382%  Box 4 Bourne Reagan          13.9303%
+52    GOSFORD          R3     2.6776%  Box 2 Creeping Sailor        14.6492%  Box 6 Blacklist              11.9716%
+53    WARRNAMBOOL      R12    2.6701%  Box 4 Seats Two              28.0259%  Box 8 Hooked And Happy       25.3558%
+54    Angle Park       R2     2.6401%  Box 1 Zinfandel Buck         15.3171%  Box 2 Regal Mack             12.6770%
+55    GUNNEDAH         R8     2.6381%  Box 4 Armatree Diesel        17.7803%  Box 2 Tommy The Frog         15.1422%
+56    SANDOWN          R4     2.5699%  Box 5 Mepunga Donna          12.1622%  Box 2 Ulenta Bale             9.5923%
+57    GOSFORD          R5     2.3715%  Box 2 Pitman Go Well         24.5904%  Box 8 Hard Right             22.2189%
+58    Q LAKESIDE       R11    2.0610%  Box 7 Cash Cruise            24.5468%  Box 2 Mystic Bloom           22.4858%
+59    GUNNEDAH         R10    1.9879%  Box 5 Burnside Libby         13.1857%  Box 2 Flying Bullet          11.1978%
+60    GUNNEDAH         R6     1.9603%  Box 6 Armatree Pasta         16.5627%  Box 8 Ava's Milo             14.6024%
+61    SANDOWN          R5     1.6988%  Box 4 Lil Rex                27.4412%  Box 2 Star Note              25.7424%
+62    GUNNEDAH         R1     1.5869%  Box 7 Pa's Pyjamas           10.1917%  Box 4 Mia On Pointe           8.6048%
+63    Angle Park       R7     1.3484%  Box 8 She Will Satisfy       14.5551%  Box 7 Zinfandel Holy         13.2067%
+64    MT GAMBIER       R4     1.3296%  Box 4 Mister Cadillac        18.5365%  Box 1 Cantara Pearl          17.2069%
+----------------------------------------------------------------------------------------------------
+
+Total races ranked: 64
+
+🏆 BEST BET: WARRNAMBOOL Race 7 - Box 7 Flying Intention (gap: 24.4119%)
